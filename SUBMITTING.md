@@ -23,4 +23,4 @@ You can hand this file to your coding agent. Two steps stay with you: choosing t
    - indexes and caches your project rebuilds on start
    - `.DS_Store`, `.idea/`, `.vscode/`
 8. **Check the zip.** List its contents, confirm nothing from step 7 slipped in, and note its size. If it is over 20 MB, something from that list is probably inside.
-9. **Upload** the zip through the submission form. Its link is on the page you saw when you registered. The form asks you to sign in with a Google account; if that account's email differs from the one you registered with, the form has a field for it.
+9. **[Upload your ZIP using the submission form](https://forms.gle/i73o9cZpFSVu3LJK6).** Sign in with the Google account you used to register. If you use another account, enter your registration email in the first field. Check that you selected the final `policybot-submission.zip` before submitting. You can edit your written answers afterwards, but you cannot replace the file.

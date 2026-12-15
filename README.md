@@ -57,7 +57,7 @@ uv run python challenge/run_blind.py --base-url http://localhost:8000
 uv run python challenge/check_submission.py
 ```
 
-Then follow `SUBMITTING.md`.
+Follow the [submission checklist](SUBMITTING.md), then [upload your ZIP using the submission form](https://forms.gle/i73o9cZpFSVu3LJK6).
 
 ## Design notes
 

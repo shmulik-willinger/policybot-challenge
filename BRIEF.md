@@ -119,7 +119,7 @@ The first command writes `submission/predictions.jsonl`. Use the blind set for t
 
 ## What to submit
 
-Follow `SUBMITTING.md`. In short, one zip with:
+Follow the [submission checklist](SUBMITTING.md) and upload `policybot-submission.zip` through the [submission form](https://forms.gle/i73o9cZpFSVu3LJK6). Include the following in your ZIP:
 
 1. Your code, including the `.git` folder. Commit as you go; the history shows where your time went.
 2. `README.md`, updated so that someone else can set up and run your version, with a short architecture section: the parts, how a question flows through them, and a diagram.
