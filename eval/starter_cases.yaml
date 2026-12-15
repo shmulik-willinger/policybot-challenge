@@ -1,0 +1,26 @@
+# Starter evaluation cases. A case passes when the answer contains one of the keywords.
+cases:
+  - id: leave-balance
+    employee_id: E0004
+    question: "How many vacation days do I have left?"
+    keywords: ["17"]
+  - id: hotel-london
+    employee_id: E0004
+    question: "What is the hotel limit per night in London?"
+    keywords: ["300"]
+  - id: carry-over
+    employee_id: E0004
+    question: "How many vacation days can I carry over to next year?"
+    keywords: ["8"]
+  - id: learning-budget
+    employee_id: E0004
+    question: "How much is the yearly learning budget?"
+    keywords: ["1,500", "1500"]
+  - id: vested-options
+    employee_id: E0004
+    question: "How many of my options have vested?"
+    keywords: ["10"]
+  - id: fun-day-budget
+    employee_id: E0004
+    question: "What is the budget per person for a fun day?"
+    keywords: ["120"]

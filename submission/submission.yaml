@@ -1,0 +1,41 @@
+# Fill this in before you submit. challenge/check_submission.py checks it.
+
+participant_id: ""        # the email address you registered with
+
+# Every model your server called during the blind run. Use public list prices, in US dollars
+# per million tokens, and say where you read them. A model you ran locally costs 0; describe
+# the hardware instead.
+models:
+  - name: ""                    # exactly as it appears in usage.model in predictions.jsonl
+    provider: ""                # for example OpenRouter, Ollama, a vendor API
+    used_for: ""                # for example "answers", "query rewrite", "judge"
+    input_usd_per_mtok:
+    output_usd_per_mtok:
+    cached_input_usd_per_mtok:  # optional, only if your usage reports cached_input_tokens
+    price_source_url: ""
+
+local_hardware: ""        # only if a model ran locally: machine, GPU or chip, RAM
+
+# What you actually paid or would have paid at list price while working on this, all runs included.
+development_spend_usd:
+
+# Minutes, as honestly as you can. Rough numbers are fine.
+time_log_minutes:
+  reading_and_setup:
+  diagnosing_the_baseline:
+  evaluation:
+  building_and_fixing:
+  model_choice_and_cost:
+  blind_run_and_report:
+
+# The AI tools you worked with, and the model behind each if you know it.
+ai_tools_used:
+  - tool: ""                # for example Claude Code, Cursor, Codex, ChatGPT
+    model: ""
+    used_for: ""            # for example "building", "reviewing the other tool's work", "evaluation cases"
+
+# Your own reading of the blind run, from predictions.jsonl and your prices.
+blind_run:
+  date: ""
+  total_cost_usd:
+  p95_latency_s:
